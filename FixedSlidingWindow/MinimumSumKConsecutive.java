@@ -1,4 +1,4 @@
-
+package FixedSlidingWindow;
 class MinimumSumKConsecutive {
     public static void main(String[] args) {
 

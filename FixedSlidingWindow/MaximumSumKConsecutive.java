@@ -1,4 +1,4 @@
-
+package FixedSlidingWindow;
 class MaximumSumKConsecutive {
     public static void main(String[] args) {
 

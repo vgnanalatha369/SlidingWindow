@@ -1,4 +1,4 @@
-
+package FixedSlidingWindow;
 import java.util.*;
 
 class AverageOfSubarrays {
